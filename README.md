@@ -9,14 +9,14 @@ everything yet. If you want a specific feature to be added, create a new issue! 
 |------------------|---------------|-----------------------------------------------------------------------------------------------------------------------------|
 | macOS            | Intel x86-64  | `sudo curl -L -o /usr/local/bin/mkmod https://snackbag.net/mkmod/latest-macOS-amd64 && sudo chmod a+x /usr/local/bin/mkmod` |
 | macOS            | Apple Silicon | `sudo curl -L -o /usr/local/bin/mkmod https://snackbag.net/mkmod/latest-macOS-arm64 && sudo chmod a+x /usr/local/bin/mkmod` |
-| Windows          | 64-bit x86-64 | `curl -L -o mkmod.exe https://snackbag.net/mkmod/latest-windows-amd64.exe && move /y mkmod.exe "%windir%\System32"`         |
+| Windows          | 64-bit x86-64 | `mkdir C:\Tools 2>nul && curl -L -o C:\Tools\mkmod.exe https://snackbag.net/mkmod/latest-windows-amd64.exe && setx PATH "%PATH%;C:\Tools"`         |
 | Windows          | 64-bit ARM    | `curl -L -o mkmod.exe https://snackbag.net/mkmod/latest-windows-arm64.exe && move /y mkmod.exe "%windir%\System32"`         |
 | Linux            | x86-64        | `sudo curl -L -o /usr/local/bin/mkmod https://snackbag.net/mkmod/latest-linux-amd64 && sudo chmod a+x /usr/local/bin/mkmod` |
 | Linux            | ARM64         | `sudo curl -L -o /usr/local/bin/mkmod https://snackbag.net/mkmod/latest-linux-arm64 && sudo chmod a+x /usr/local/bin/mkmod` |                                                                                                                 |
 
 **De-installation**\
 macOS: `rm -f /usr/local/bin/mkmod`\
-Windows: `del /f /q "%windir%\System32\mkmod.exe"`\
+Windows: `del /f /q "C:\Tools\mkmod.exe"`\
 Linux: `rm -f /usr/local/bin/mkmod`
 
 ## Usage
