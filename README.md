@@ -1,3 +1,11 @@
+# Archived
+
+The tool only partly fulfilled its purpose: simplifying mod management. While creation became a 
+breeze, maintaining said mods remained a chore. Additionally, mkmod didn't support extensions, and 
+was hard to update. This resulted in lack of maintaining and subsequent abandonment. 
+[Flatmod](https://github.com/flatmod/flatmod) solves these issues and should be used as a 
+replacement.
+
 # mkmod
 
 mkmod is a command line tool to quickly create mod templates. It is still under heavy development and may not support
